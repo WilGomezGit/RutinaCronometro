@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#5B47E0">
+  <link rel="manifest" href="manifest.webmanifest">
   <title>Wil Fit Timer</title>
   <link rel="icon" type="image/svg+xml" href="assets/img/logo-icon.svg">
   <link rel="apple-touch-icon" href="assets/img/logo-icon.svg">
@@ -79,6 +80,11 @@
         <span class="qtxt"><b>Configurar rutina</b><small>Series, tiempos y descansos</small></span>
         <svg class="ico chev"><use href="#i-chev"/></svg>
       </a>
+      <button type="button" class="qlink" id="installApp" hidden>
+        <span class="qicon a"><svg class="ico"><use href="#i-home"/></svg></span>
+        <span class="qtxt"><b>Instalar app</b><small>Úsala como programa en tu equipo, sin internet</small></span>
+        <svg class="ico chev"><use href="#i-chev"/></svg>
+      </button>
     </aside>
   </main>
 
@@ -86,5 +92,6 @@
 
   <script src="js/config.js?v=1792790150"></script>
   <script src="js/inicio.js?v=1792790150"></script>
+  <script src="js/pwa.js"></script>
 </body>
 </html>
