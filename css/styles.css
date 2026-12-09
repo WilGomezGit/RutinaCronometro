@@ -314,3 +314,5 @@ input[type=number]{text-align:center;font-family:var(--font-num);font-variant-nu
 @media(min-width:900px){#viewReloj .clock-card{background:rgba(255,255,255,.4)}}
 
 .hint.live{color:var(--work-d);font-weight:600;min-height:1.4em}
+.qlink{width:100%;text-align:left;font:inherit;cursor:pointer}
+.qlink[hidden]{display:none}

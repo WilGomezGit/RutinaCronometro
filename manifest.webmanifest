@@ -1,0 +1,17 @@
+{
+  "name": "Wil Fit Timer",
+  "short_name": "Wil Fit Timer",
+  "description": "Cronómetro de intervalos para salto de cuerda y ejercicios.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F4FA",
+  "theme_color": "#5B47E0",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

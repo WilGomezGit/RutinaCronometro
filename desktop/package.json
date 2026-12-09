@@ -1,0 +1,37 @@
+{
+  "name": "wil-fit-timer",
+  "productName": "Wil Fit Timer",
+  "version": "1.0.0",
+  "description": "Cronómetro de intervalos para salto de cuerda y ejercicios",
+  "author": "Wil Gómez",
+  "main": "main.js",
+  "scripts": {
+    "preparar": "node preparar.js",
+    "start": "npm run preparar && electron .",
+    "dist": "npm run preparar && electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.wilgomez.wilfittimer",
+    "productName": "Wil Fit Timer",
+    "files": ["main.js", "app/**/*"],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }, { "target": "portable", "arch": ["x64"] }],
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Wil Fit Timer",
+      "artifactName": "Wil-Fit-Timer-Instalador-${version}.${ext}"
+    },
+    "portable": { "artifactName": "Wil-Fit-Timer-Portable-${version}.${ext}" },
+    "directories": { "output": "dist" }
+  }
+}
